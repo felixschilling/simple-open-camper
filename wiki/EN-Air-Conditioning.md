@@ -11,7 +11,7 @@ level**; tapping opens the control window, in the editor the device is listed as
 | Truma Saphir without CP Plus (remote only) | IR satellite, learn the remote's buttons | [IR satellite](EN-Satellite-IR#learning-buttons-eg-truma-saphir) |
 | Truma Aventa comfort/eco 2nd generation | Bluetooth (iNet X or its own interface) | [Truma iNet X](EN-Truma-iNet-X) |
 | Dometic FreshJet (FJX, FJZ, 1700 …) | Bluetooth | below |
-| Gree (roof and wall units with Wi-Fi, "Gree+" app) | Wi-Fi, local without cloud | below |
+| Gree and rebranded units, e.g. Berger Arktar Roof (Wi-Fi, "Gree+" app) | Wi-Fi, local without cloud | below |
 | MaxxFan Deluxe (roof fan) | infrared via an [IR satellite](EN-Satellite-IR) | [IR satellite](EN-Satellite-IR) |
 
 ---
@@ -43,10 +43,14 @@ the unit.
 
 ---
 
-### ❄️ Gree via Wi-Fi *(beta: tested on a 3600 W unit)*
+### ❄️ Gree via Wi-Fi *(beta: tested with a Berger Arktar Roof 3600)*
 
 Gree air conditioners with a Wi-Fi module (**"Gree+"** app). The panel talks to the unit directly over Wi-Fi, without
 cloud or account. Protocol knowledge from cmroche/greeclimate and tomikaa87/gree-remote, own implementation.
+
+**Which units?** Many air conditioners are made by Gree but sold under other brands. Tested with the
+[Berger Arktar Roof 3600](https://www.fritz-berger.de/artikel/berger-arktar-roof-dachklimaanlage-mit-heizung-2.650-3.600-w-480408) (roof air conditioner with heating), which identifies itself as "gree" on the Wi-Fi. If a unit can be operated with
+the "Gree+" app, chances are good – other models have not been tried yet.
 
 **Connection:** no wires. Air conditioner and panel have to be on the **same Wi-Fi** (2.4 GHz, e.g. the router in the
 vehicle). A guest network or client isolation in the router prevents the connection.

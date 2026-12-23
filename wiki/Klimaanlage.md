@@ -11,7 +11,7 @@ Klimaanlagen bekommen dieselbe Kachel wie die Heizung, nur mit Schneeflocke: **E
 | Truma Saphir ohne CP Plus (nur Fernbedienung) | IR-Satellit, Tasten der Fernbedienung anlernen | [IR-Satellit](Satelliten-IR#tasten-anlernen-z-b-truma-saphir) |
 | Truma Aventa comfort/eco 2. Generation | Bluetooth (iNet X oder eigene Schnittstelle) | [Truma iNet X](Truma-iNet-X) |
 | Dometic FreshJet (FJX, FJZ, 1700 …) | Bluetooth | unten |
-| Gree (Dach- und Wandgeräte mit WLAN, App „Gree+“) | WLAN, lokal ohne Cloud | unten |
+| Gree und baugleiche Geräte anderer Marken, z. B. Berger Arktar Roof (WLAN, App „Gree+“) | WLAN, lokal ohne Cloud | unten |
 | MaxxFan Deluxe (Dachlüfter) | Infrarot über einen [IR-Satelliten](Satelliten-IR) | [IR-Satellit](Satelliten-IR) |
 
 ---
@@ -44,10 +44,14 @@ Schlafmodus lassen sich nur am Gerät wählen.
 
 ---
 
-### ❄️ Gree per WLAN *(Beta: an einem 3600-W-Gerät getestet)*
+### ❄️ Gree per WLAN *(Beta: mit einer Berger Arktar Roof 3600 getestet)*
 
 Klimaanlagen von Gree mit WLAN-Modul (App **„Gree+“**). Das Panel spricht direkt im WLAN mit dem Gerät, ohne Cloud und
 ohne Konto. Protokollwissen aus cmroche/greeclimate und tomikaa87/gree-remote, eigene Umsetzung.
+
+**Welche Geräte?** Viele Klimaanlagen stammen von Gree, werden aber unter anderen Marken verkauft. Getestet wurde mit der
+[Berger Arktar Roof 3600](https://www.fritz-berger.de/artikel/berger-arktar-roof-dachklimaanlage-mit-heizung-2.650-3.600-w-480408) (Dachklimaanlage mit Heizung), die sich im WLAN als „gree“ meldet. Lässt sich eine Klimaanlage mit der App „Gree+“ bedienen,
+stehen die Chancen gut – andere Modelle sind noch nicht ausprobiert.
 
 **Anschluss:** keine Kabel. Klimaanlage und Panel müssen im **selben WLAN** sein (2,4 GHz, z. B. der Router im
 Fahrzeug). Ein Gast-WLAN oder „Geräte voneinander trennen“ im Router verhindert die Verbindung.

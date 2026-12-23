@@ -3,8 +3,8 @@
 Grundlage: [cmroche/greeclimate](https://github.com/cmroche/greeclimate) und
 [tomikaa87/gree-remote](https://github.com/tomikaa87/gree-remote) (beide GPL-3.0), nur Protokollwissen, kein Code
 übernommen. Eigene Umsetzung in `src/gree_proto.h` (Rahmen) und `src/gree.cpp` (Netzwerk, Kachel `trumaheat:gree`,
-Schalter `WITH_GREE`), Probe am PC: `tools/test_gree.cpp`. **An einem 3600-W-Gerät (WLAN-Modul V1.45)
-getestet: Suche, Schlüssel, Auslesen und Schalten.**
+Schalter `WITH_GREE`), Probe am PC: `tools/test_gree.cpp`. **Mit einer Berger Arktar Roof 3600 (meldet
+sich als Marke „gree“, WLAN-Modul V1.45) getestet: Suche, Schlüssel, Auslesen und Schalten.**
 
 ## Rahmen
 
