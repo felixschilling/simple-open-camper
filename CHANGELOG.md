@@ -9,6 +9,9 @@ Alle Firmwares (Panels, Satelliten, Victron-Display, Zigbee-Modul) tragen diesel
 - **PowerBoozt- und Wattstunde-Nova-Akkus** *(PowerBoozt an einem 200-Ah-Akku getestet, Nova Beta)*: Akkus, die sich als
   „BT-Battery“ melden, werden bei der Suche erkannt und liefern Ladezustand, Spannung, Strom, Temperatur, Zyklen,
   Nennkapazität, Zellspannungen und Alarme. Nur lesen, keine PIN.
+- **Gree-Klimaanlagen im WLAN** *(Beta: an einem 3600-W-Gerät getestet)*: Klimaanlagen mit der App „Gree+“ erscheinen
+  als Kachel „Klima“ – Ein/Aus, Modus, Soll 16–30 °C, Lüfter und Raumtemperatur; Schlafmodus, Licht und LED-Licht als
+  eigene Schalter. Direkt im WLAN, ohne Cloud. Einrichten unter Gas/Heizung, ab Werk aus.
 
 ## 0.2.59 – 2026-12-23
 
